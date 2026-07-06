@@ -1,0 +1,14 @@
+# Normalize line endings to LF on checkin
+* text=auto eol=lf
+
+# Binaries
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# Generated / lockfiles — collapse in diffs
+pnpm-lock.yaml linguist-generated=true -diff

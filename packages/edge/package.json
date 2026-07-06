@@ -1,0 +1,43 @@
+{
+  "name": "@devperch/edge",
+  "version": "0.1.0",
+  "description": "Open-source, self-hostable devperch edge — sish-style SSH tunnel multiplexer with wildcard TLS (v1); native WSS multiplexer (v2).",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "tunnel",
+    "reverse-proxy",
+    "ssh",
+    "sish",
+    "wildcard-tls",
+    "devperch"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "ssh2": "^1.15.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.0"
+  }
+}

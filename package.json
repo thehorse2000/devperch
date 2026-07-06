@@ -1,0 +1,25 @@
+{
+  "name": "devperch-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Give any local next dev a permanent, HTTPS, reachable-from-anywhere URL.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@10.15.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean && rimraf node_modules",
+    "cli": "pnpm --filter devperch exec devperch"
+  },
+  "devDependencies": {
+    "rimraf": "^6.0.1",
+    "turbo": "^2.5.0",
+    "typescript": "^5.6.0"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "devperch",
+  "version": "0.1.0",
+  "description": "Give any local next dev a permanent, HTTPS, reachable-from-anywhere URL — with the Next.js papercuts wired for you.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "next",
+    "nextjs",
+    "tunnel",
+    "https",
+    "hmr",
+    "dev",
+    "ngrok",
+    "devtools"
+  ],
+  "bin": {
+    "devperch": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsc -p tsconfig.json --watch",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@babel/parser": "^7.25.0",
+    "@devperch/dashboard": "workspace:*",
+    "cac": "^6.7.14",
+    "execa": "^9.0.0",
+    "get-port": "^7.1.0",
+    "http-proxy": "^1.18.1",
+    "qrcode-terminal": "^0.12.0",
+    "recast": "^0.23.0",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "@types/http-proxy": "^1.17.15",
+    "@types/node": "^20.14.0",
+    "@types/ws": "^8.5.10",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.6.0"
+  }
+}
